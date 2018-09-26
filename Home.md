@@ -8,4 +8,4 @@ Once installed, µFunds is ready to use: after introducing the data attribute an
 
 Starting from the `muFunds()` function call, µFunds will fetch a Morningstar quote or snapshot page and load the asked attribute of the asset from it, thanks to a rudimentary but effective tool called HTML parsing. Google Apps Script's cache may be used as an intermediate step to avoid fetching several times the same page within a small period of time.
 
-No other intermediate steps are executed, and µFunds does not save your data anywhere. Only Morningstar can get anonymous information as a result of the quote or snapshot page being loaded, probably only for statistics purposes. As a consequence, our privacy policy is really simple and available here.
+No other intermediate steps are executed, and µFunds does not save your data anywhere. Only Morningstar can get anonymous information as a result of the quote or snapshot page being loaded, probably only for statistics purposes. As a consequence, our privacy policy is really simple, including how µFunds works, and is available [here](https://github.com/joseballester/muFunds/wiki/Privacy-policy).
