@@ -36,7 +36,7 @@ For complete information about compatible assets, countries and identifiers, che
 
 2. `id`: Asset identifier. Please refer to the [Compatibility](https://github.com/joseballester/muFunds/wiki/Compatibility) page for a complete list of identifiers for each asset and country.
 
-3. `country` (optional): 2-letter code of a country in which the asset is available for sale. This forces µFunds to load a _snapshot_ page for the defined country. In general, this argument **is not needed** but in certain cases it can lead to more accurate or reliable data. For more information, refer to the [Detailed behavior](https://github.com/joseballester/muFunds/wiki/Detailed-behavior) page.
+3. `country` (optional): [compatible 2-letter code of a country](https://github.com/joseballester/muFunds/wiki/Compatibility#snapshot-country-codes) in which the asset is available for sale. This forces µFunds to load a _snapshot_ page for the defined country. In general, this argument **is not needed** but in certain cases it can lead to more accurate or reliable data. For more information, refer to the [Detailed behavior](https://github.com/joseballester/muFunds/wiki/Detailed-behavior) page.
 
 ## How it works
 
