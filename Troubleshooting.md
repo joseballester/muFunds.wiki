@@ -1,4 +1,4 @@
-This page aims to consider, comment and solve errors that µFunds users can face in execution time.
+This page aims to consider, comment and solve errors that µFunds users can face.
 
 1. **Error: You have selected an invalid option.**
 
