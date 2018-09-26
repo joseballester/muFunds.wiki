@@ -10,8 +10,37 @@ This page aims to include all countries and asset types that are compatible with
 
 | Country | Asset type | Compatible identifiers | Compatible modes |
 | ------------- | ------------- | ------------- | ------------- |
+| Australia | Mutual funds | APIR | None (coming soon)  |
+| Austria | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
+| Belgium | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
+| Denmark | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
+| Finland | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
+| France | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
+| Germany | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
+| Hong Kong | Mutual funds | ISIN, Morningstar ID | Quote only |
+| Hong Kong | ETFs (2) | ISIN, Morningstar ID, SEHK Stock Code | Quote only |
+| Iceland | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
+| Ireland | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
+| Italy | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
+| Luxembourg | Mutual funds | ISIN, Morningstar ID | Quote and snapshot (1) |
+| Norway | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
+| Netherlands | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
+| New Zealand | Mutual funds | APIR | None (coming soon)  |
+| Portugal | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
+| Singapore | Mutual funds | ISIN, Morningstar ID | Quote only |
+| Singapore | ETFs (2) | ISIN, Morningstar ID, SGX Stock Code | Quote only |
+| Singapore | Insurance Linked Funds | Morningstar ID | Quote only |
+| South Africa | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
 | Spain | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
-| Spain | Pension plans | Morningstar ID | Quote |
+| Spain | Pension plans | Morningstar ID | Quote only |
+| Spain | ETFs (2) | ISIN, Morningstar ID, Ticker | Quote and snapshot |
+| Switzerland | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
+| United Kingdom | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
+| United States | Mutual funds | Ticker | Quote only |
+
+(1) This country does not have its own Morningstar international version. Therefore, snapshot pages should be loaded for a country in which the asset is available for sale, but not the asset's country itself.
+
+(2) For ETFs, stocks and other real-time NAV assets, using Google Finance is preferred over µFunds.
 
 ## Snapshot country codes
 Currently, µFunds can only parse [_snapshot_ pages](https://github.com/joseballester/muFunds/wiki/Detailed-behavior#quote-and-snapshot-pages) from the following countries. Please take that into consideration when using the `country` parameter in the `muFunds` function.
