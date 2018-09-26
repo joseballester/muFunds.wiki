@@ -1,6 +1,6 @@
 ## About µFunds
 
-µFunds is a Google Sheets add-on introducing all type of data for your assets into your spreadsheet: last NAV and its date, currency or expenses ratio, as well as fund category, investment style and other attributes from Morningstar. By the use of a simple spreadsheet formula, the desired data can be introduced into your document for many purposes, e.g. portfolio supervision and management or investment strategies. 
+µFunds is a Google Sheets add-on introducing all type of data for your assets (mainly mutual funds and pension plans) into your spreadsheet: last NAV and its date, currency or expenses ratio, as well as fund category, investment style and other attributes from Morningstar. By the use of a simple spreadsheet formula, the desired data can be introduced into your document for many purposes, e.g. portfolio supervision and management or investment strategies. 
 
 Once installed, µFunds is ready to use: after introducing the data attribute and the asset identifier, the information will appear in the selected cell. The compatible assets are mutual funds and pension plans from many countries, that can be identified by their ISIN (European funds), ticker (American funds) and also by their Morningstar Security ID (all funds and many pension plans).
 
