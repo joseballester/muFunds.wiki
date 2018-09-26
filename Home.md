@@ -6,12 +6,6 @@
 
 For complete information about compatible assets, countries and identifiers, check our [Compatibility](https://github.com/joseballester/muFunds/wiki/Compatibility) page.
 
-## How it works
-
-Starting from the `muFunds()` function call, µFunds will fetch a Morningstar quote or snapshot page and load the asked attribute of the asset from it, thanks to a rudimentary but effective tool called HTML parsing. Google Apps Script's cache may be used as an intermediate step to avoid fetching several times the same page within a small period of time.
-
-For detailed information about how µFunds works, including all the use cases, please check the [Detailed behavior](https://github.com/joseballester/muFunds/wiki/Detailed-behavior) page.
-
 ## How to install
 
 ### Install as a Google Sheets addon (first use)
@@ -27,6 +21,28 @@ For detailed information about how µFunds works, including all the use cases, p
 1. In a new or existing spreadsheet, where you aim to use µFunds, navigate through the menu bar and choose **Add-ons > Manage addons**.
 
 2. A new window will open. For µFunds, click on **Manage** and press **Use in this document**. Now you can use µFunds!
+
+## How to use
+
+µFunds makes you able to use the `muFunds` function in any cell within your spreadsheet. This function takes three arguments, so you can call it as `=muFunds(option, id [, country])` with:
+
+1. `option`: Asset attribute that you want to import in that cell. Possible options are: 
+    1. `nav`: Net Asset Value (NAV) or price.
+    2. `change`: Last NAV/price change.
+    3. `currency`: Asset currency, in 3-letter code.
+    4. `date`: Last NAV/price date.
+    5. `expenses`: Total Expenses Ratio (TER).
+    6. `category`: Fund category according to Morningstar.
+
+2. `id`: Asset identifier. Please refer to the [Compatibility](https://github.com/joseballester/muFunds/wiki/Compatibility) page for a complete list of identifiers for each asset and country.
+
+3. `country` (optional): 2-letter code of a country in which the asset is available for sale. This forces µFunds to load a _snapshot_ page for the defined country. In general, this argument **is not needed** but in certain cases it can lead to more accurate or reliable data. For more information, refer to the [Detailed behavior](https://github.com/joseballester/muFunds/wiki/Detailed-behavior) page.
+
+## How it works
+
+Starting from the `muFunds()` function call, µFunds will fetch a Morningstar quote or snapshot page and load the asked attribute of the asset from it, thanks to a rudimentary but effective tool called HTML parsing. Google Apps Script's cache may be used as an intermediate step to avoid fetching several times the same page within a small period of time.
+
+For detailed information about how µFunds works, including all the use cases, please check the [Detailed behavior](https://github.com/joseballester/muFunds/wiki/Detailed-behavior) page.
 
 ## Privacy
 
