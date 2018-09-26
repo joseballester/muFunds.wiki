@@ -2,7 +2,7 @@ In a few words, µFunds works by fetching a Morningstar page, parsing the asked 
 
 1. The user calls the `muFunds` function from a Google Sheets spreadsheet for a certain `option` (asset attribute), `id` (asset identifier) and, optionally, `country` (a country in which the asset is available for sale).
 
-2. If `country` is explicitly given by the user, then µFunds plans to fetch a Morningstar _snapshot_ page for the introduced international version. Otherwise, µFunds plans to fetch a Morningstar _quote_ page, with no associated country. 
+2. If `country` is explicitly given by the user, then µFunds plans to fetch a Morningstar [_snapshot_ page](https://github.com/joseballester/muFunds/wiki/Detailed-behavior#quote-and-snapshot-pages) for the introduced international version. Otherwise, µFunds plans to fetch a Morningstar [_quote_ page](https://github.com/joseballester/muFunds/wiki/Detailed-behavior#quote-and-snapshot-pages), with no associated country. 
 
     1. If the page is cached by Google Apps Script's cache from the last 2 hours, then no external call is performed.
     2. Otherwise, the page is fetched and saved in Google Apps Script's cache for the next 2 hours.
