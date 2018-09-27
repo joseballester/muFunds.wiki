@@ -10,7 +10,7 @@ This page aims to include all countries and asset types that are compatible with
 
 | Country | Asset type | Compatible identifiers | Compatible modes |
 | ------------- | ------------- | ------------- | ------------- |
-| Australia | Mutual funds | APIR | None (coming soon)  |
+| Australia | Mutual funds | APIR | Snapshot only (3)  |
 | Austria | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
 | Belgium | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
 | Denmark | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
@@ -25,7 +25,7 @@ This page aims to include all countries and asset types that are compatible with
 | Luxembourg | Mutual funds | ISIN, Morningstar ID | Quote and snapshot (1) |
 | Norway | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
 | Netherlands | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
-| New Zealand | Mutual funds | APIR | None (coming soon)  |
+| New Zealand | Mutual funds | APIR | Snapshot only (3) |
 | Portugal | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
 | Singapore | Mutual funds | ISIN, Morningstar ID | Quote only |
 | Singapore | ETFs (2) | ISIN, Morningstar ID, SGX Stock Code | Quote only |
@@ -42,11 +42,14 @@ This page aims to include all countries and asset types that are compatible with
 
 (2) For ETFs, stocks and other real-time NAV assets, using Google Finance is preferred over µFunds.
 
+(3) For mutual funds in Australia and New Zealand: `nav` represents the last Exit Price, `change` represents weekly change, and `expenses` present last ICR (Indirect Costs Ratio) data.
+
 ## Snapshot country codes
 Currently, µFunds can only parse [_snapshot_ pages](https://github.com/joseballester/muFunds/wiki/Detailed-behavior#quote-and-snapshot-pages) from the following countries. Please take that into consideration when using the `country` parameter in the `muFunds` function.
 
 | Country | Code | Base URL |
 | --- | --- | --- |
+| Australia | `au` | `http://www.morningstar.com.au` |
 | Austria | `at` | `http://www.morningstar.at/at` |
 | Belgium | `be` | `http://www.morningstar.be/be` |
 | Denmark | `dk` | `http://www.morningstar.dk/dk` |
