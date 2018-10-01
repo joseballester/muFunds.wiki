@@ -2,9 +2,17 @@ This page aims to include all countries and asset types that are compatible with
 
 ## About asset identifiers
 
-* ISIN
-* Morningstar ID
-* American fund ticker
+* **ISIN** or International Securities Identification Number. The ISIN is a 12-character alphanumeric code used for unique identification of a security, as a result of normalizing its assigned national identifier. Its first two characters represent the issuing country, followed by nine alpha-numeric characters (the National Securities Identifying Number or NSIN) and one numerical check digit.
+
+    Most securities (equities, debt, entitlements, derivatives...) are identified by a ISIN, which makes a standard asset identifier and the most used for identifying assets in µFunds.
+
+* **Morningstar ID** (non-official name). Apart from standard codes that identify certain assets, in most countries Morningstar uses an internal code to identify each tracked asset, which we will call _Morningstar ID_. This information is can be really useful for certain assets that cannot be found in Morningstar by any other code (e.g. pension plans).
+
+    In this case, you can obtain this ID by searching an asset in Morningstar (preferably European versions) and extracting it as the `id` query parameter of the asset's page URL. For example, the Morningstar ID for the [Vanguard Total Stock ETF (American ETF)](http://www.morningstar.co.uk/uk/etf/snapshot/snapshot.aspx?id=0P00002DAJ) is `0P00002DAJ`, or for the [azValor Global Value PP (Spanish pension plan)](http://tools.morningstar.es/0sgtldtyat/snapshot/snapshot.aspx?SecurityToken=F00000XL5T]2]0]FOESP$$PEN) is `F00000XL5T`.
+
+* **Country or market ticker**. Certain assets can be identified through a ticker in their market. However, Morningstar does not use prefixes for different markets, resulting in ticker coincidences between markets. Therefore, identifying assets via another identifier (ISIN or Morningstar ID) is preferable, although tickers will probably work for most American mutual funds. For stocks or ETFs, consider [using the Google Finance function](https://github.com/joseballester/muFunds/wiki/Compatibility/_edit#etfs-stocks-and-other-real-time-data-assets) instead of µFunds.
+
+* **APIR**. The APIR code is universal across the Australian wealth management industry, being used by all the distribution platforms, custodians and fund administrators. Australian mutual funds have certain peculiarities that make them not compatible with Morningstar's quote pages, and must be searched by their APIR in snapshot pages.
 
 ## Compatible assets
 
@@ -38,7 +46,7 @@ As µFunds returns data for most of the assets tracked by Morningstar, it can be
 | South Africa | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
 | Spain | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
 | Spain | Pension plans | Morningstar ID | Quote only |
-| Spain | ETFs (2) | ISIN, Morningstar ID, Ticker | Quote and snapshot |
+| Spain | ETFs (2) | ISIN, Morningstar ID, BME Ticker | Quote and snapshot |
 | Switzerland | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
 | United Kingdom | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
 | United States | Mutual funds | Ticker | Quote only |
