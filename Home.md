@@ -2,9 +2,7 @@
 
 ## Compatible assets
 
-µFunds aims to provide relevant information for most of the assets tracked by Morningstar, especially mutual funds and pension plans, from all continents. Furthermore, sometimes it can accidentally be compatible with ETFs or stocks, but in this case we recommend using the Google Finance function over µFunds.
-
-For complete information about compatible assets, countries and identifiers, check our [Compatibility](https://github.com/joseballester/muFunds/wiki/Compatibility) page.
+µFunds aims to provide relevant information for most of the assets tracked by Morningstar, especially mutual funds and pension plans, from all continents. Furthermore, sometimes it can accidentally be compatible with ETFs or stocks, but in this case we recommend using the Google Finance function over µFunds. For more information, check our [Compatibility](https://github.com/joseballester/muFunds/wiki/Compatibility) page.
 
 ## How to install
 
