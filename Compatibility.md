@@ -49,13 +49,15 @@ As µFunds returns data for most of the assets tracked by Morningstar, it can be
 | Spain | ETFs (2) | ISIN, Morningstar ID, BME Ticker | Quote and snapshot |
 | Switzerland | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
 | United Kingdom | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
-| United States | Mutual funds | ISIN, Ticker | Quote only |
+| United States | Mutual funds (4) | ISIN, Ticker, CUSIP | Quote only |
 
 (1) This country does not have its own Morningstar international version. Therefore, snapshot pages should be loaded for a country in which the asset is available for sale, but not the asset's country itself.
 
 (2) For ETFs, stocks and other real-time NAV assets, using Google Finance is preferred over µFunds.
 
 (3) For mutual funds in Australia and New Zealand: `nav` represents the last Exit Price, `change` represents weekly change, and `expenses` present last ICR (Indirect Costs Ratio) data.
+
+(4) Remember that the Google Finance function is compatible with American mutual funds, so it can be a more attractive option in certain cases.
 
 ## Snapshot country codes
 Currently, µFunds can only parse [_snapshot_ pages](https://github.com/joseballester/muFunds/wiki/Detailed-behavior#quote-and-snapshot-pages) from the following countries. Please take that into consideration when using the `country` parameter in the `muFunds` function.
