@@ -6,7 +6,7 @@ This page aims to include all countries and asset types that are compatible with
 
     Most securities (equities, debt, entitlements, derivatives...) are identified by a ISIN, which makes a standard asset identifier and the most used for identifying assets in µFunds.
 
-* **Morningstar ID** (non-official name). Apart from standard codes that identify certain assets, in most countries Morningstar uses an internal code to identify each tracked asset, which we will call _Morningstar ID_. This information is can be really useful for certain assets that cannot be found in Morningstar by any other code (e.g. pension plans).
+* **Morningstar ID** (non-official name). Apart from standard codes that identify certain assets, in most countries Morningstar uses an internal code to identify each tracked asset, which we will call _Morningstar ID_. This information can be really useful for certain assets that cannot be found in Morningstar by any other code (e.g. pension plans).
 
     In this case, you can obtain this ID by searching an asset in Morningstar (preferably European versions) and extracting it as the `id` query parameter of the asset's page URL. For example, the Morningstar ID for the [Vanguard Total Stock ETF (American ETF)](http://www.morningstar.co.uk/uk/etf/snapshot/snapshot.aspx?id=0P00002DAJ) is `0P00002DAJ`, or for the [azValor Global Value PP (Spanish pension plan)](http://tools.morningstar.es/0sgtldtyat/snapshot/snapshot.aspx?SecurityToken=F00000XL5T]2]0]FOESP$$PEN) is `F00000XL5T`.
 
@@ -17,7 +17,7 @@ This page aims to include all countries and asset types that are compatible with
 ## Compatible assets
 
 ### ETFs, stocks and other real-time data assets
-As µFunds returns data for most of the assets tracked by Morningstar, it can be accidentally compatible with assets such as stocks, Exchange Traded Funds (ETFs) or others with data values that are updated more than once daily. Of course, µFunds will return any data given by Morningstar, but in this case we recommend using the [Google Finance function included in Google Sheets](https://support.google.com/docs/answer/3093281). This last option returns updated more reliable values with smaller delays (15-30 minutes).
+As µFunds returns data for most of the assets tracked by Morningstar, it can be accidentally compatible with assets such as stocks, Exchange Traded Funds (ETFs) or others with data values that are updated more than once daily. Of course, µFunds will return any data given by Morningstar, but in this case we recommend using the [Google Finance function included in Google Sheets](https://support.google.com/docs/answer/3093281). This last option returns more reliable values that are updated with smaller delays (around 15-30 minutes).
 
 ### List of countries, assets and identifiers
 
