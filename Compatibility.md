@@ -49,7 +49,7 @@ As µFunds returns data for most of the assets tracked by Morningstar, it can be
 | Spain | ETFs (2) | ISIN, Morningstar ID, BME Ticker | Quote and snapshot |
 | Switzerland | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
 | United Kingdom | Mutual funds | ISIN, Morningstar ID | Quote and snapshot  |
-| United States | Mutual funds | Ticker | Quote only |
+| United States | Mutual funds | ISIN, Ticker | Quote only |
 
 (1) This country does not have its own Morningstar international version. Therefore, snapshot pages should be loaded for a country in which the asset is available for sale, but not the asset's country itself.
 
