@@ -36,6 +36,8 @@
 
 3. `country` (optional): [compatible 2-letter code of a country](https://github.com/joseballester/muFunds/wiki/Compatibility#snapshot-country-codes) in which the asset is available for sale. This forces µFunds to load a _snapshot_ page for the defined country. In general, this argument **is not needed** but in certain cases it can lead to more accurate or reliable data. For more information, refer to the [Detailed behavior](https://github.com/joseballester/muFunds/wiki/Detailed-behavior) page.
 
+Remember to format returned values properly, especially representing percentages when using `change` (last NAV/price change) or `expenses` (Total Expenses Ratio) options.
+
 ## How it works
 
 Starting from the `muFunds()` function call, µFunds will fetch a Morningstar quote or snapshot page and load the asked attribute of the asset from it, thanks to a rudimentary but effective tool called HTML parsing. Google Apps Script's cache may be used as an intermediate step to avoid fetching several times the same page within a small period of time.
