@@ -6,7 +6,12 @@ This page aims to include all countries and asset types that are compatible with
 * Morningstar ID
 * American fund ticker
 
-## Verified compatibility list
+## Compatible assets
+
+### ETFs, stocks and other real-time data assets
+As µFunds returns data for most of the assets tracked by Morningstar, it can be accidentally compatible with assets such as stocks, Exchange Traded Funds (ETFs) or others with data values that are updated more than once daily. Of course, µFunds will return any data given by Morningstar, but in this case we recommend using the [Google Finance function included in Google Sheets](https://support.google.com/docs/answer/3093281). This last option returns updated more reliable values with smaller delays (15-30 minutes).
+
+### List of countries, assets and identifiers
 
 | Country | Asset type | Compatible identifiers | Compatible modes |
 | ------------- | ------------- | ------------- | ------------- |
